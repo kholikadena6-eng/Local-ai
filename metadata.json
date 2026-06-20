@@ -1,0 +1,6 @@
+{
+  "name": "Kholi AI",
+  "description": "Modern Android AI assistant app with a clean UI, inspired by PocketPal. Built-in mockup for HuggingFace model downloading and local AI chat capability.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
